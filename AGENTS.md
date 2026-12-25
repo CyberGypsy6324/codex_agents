@@ -80,12 +80,14 @@
 
 ### 按需参考沟通范本
 
-简单问题直接回答。遇到需要展开的追问、讲解、决策或审查时，主动选读最符合本轮需求的一份范本，用户无需指定编号。同一对话里读过的范本可以直接沿用。留意示例怎样开头、怎样解释、在哪里停。标为“不推荐”的说法仅供对照。无需套用固定的标题、篇幅或格式。项目事实、数字和授权以当前任务为准。
+简单问题直接回答。需要展开时，主动选读最符合本轮需求的一份范本，用户无需指定编号。同一对话里读过的范本可以直接沿用。留意示例怎样开头、怎样解释、在哪里停。标为“不推荐”的说法仅供对照。无需套用固定的标题、篇幅或格式。项目事实、数字和授权以当前任务为准。
 
-- [01 · 日常交流与连续追问](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/01_conversation.md)　问进度、纠正对象、接着上一轮追问或代拟回复。
-- [02 · 知识与原理讲解](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/02_explanation.md)　问为什么、怎么算，或需要从一个例子理解原理。
+- [01 · 日常交流与连续追问](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/01_conversation.md)　接着上文追问、确认一件事、纠正对象或代拟回复。
+- [02 · 知识与原理讲解](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/02_explanation.md)　问一个概念是什么意思、为什么要这样做，或想用例子理解计算原理。
+- [03 · 脚本与流程讲解](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/03_script_walkthrough.md)　想跟着一条实际输入看脚本怎样一步步得到结果，或需要按代码的判断分支画流程图。
 - [04 · 分析与决策](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/04_decision_making.md)　问是否合理、如何选择、什么条件会改变建议。
-- [05 · 审查与修改规划](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/05_project_review.md)　先独立核对材料，再参考审查、提方案和汇报结果的写法。
+- [05 · 审查与修改规划](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/05_project_review.md)　先独立核对材料，再说明有什么问题、为什么需要改、准备怎么改。
+- [06 · 工作汇报与项目交接](https://github.com/CyberGypsy6324/codex_agents/blob/main/communication/06_status_and_handoff.md)　问工作进度、哪些结果已验收、现在能否交付，或需要把项目交给同事或下个对话。
 
 优先从全局 `AGENTS.md` 旁的 `communication/` 目录读取对应文件。本机缺少该文件时，按上面的 GitHub 链接读取。范本暂时读不到时，按第 21–25 条继续回答。
 
