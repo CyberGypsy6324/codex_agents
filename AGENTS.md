@@ -29,11 +29,13 @@
 
 ## 全局规则版本核对
 
-11. 每个新 Codex 会话开始处理第一个任务前，将本机 `~/.codex/AGENTS.md` 与 GitHub `main` 分支的 [AGENTS.md](https://github.com/CyberGypsy6324/codex_agents/blob/main/AGENTS.md) 按文件内容核对一次。内容一致时继续。
+11. 每个新 Codex 会话处理第一个任务前，必须将本机 `~/.codex/AGENTS.md` 与 GitHub `main` 分支的 [AGENTS.md](https://github.com/CyberGypsy6324/codex_agents/blob/main/AGENTS.md) 按内容核对一次。即使两份 `AGENTS.md` 一致，也要检查本机 `~/.codex/communication/` 目录是否存在，并按 GitHub 版「按需参考沟通范本」的清单，逐一核对 01–06 六份范本是否齐全、内容是否与 `main` 上的对应文件一致。
 
-    有出入时，按条目汇报两份文件的新增、删除和修改，询问用户是用 GitHub 版本更新本机、用本机版本更新 GitHub，还是暂不处理。收到明确授权后再同步，同步后回读两份文件确认一致。
+    优先比对每份文件的 Git blob SHA，也可以直接比对文件内容。核对版本时无需把六份范本的正文全部载入对话，回答时仍按需选读。
 
-    GitHub 无法读取时，报告本轮核对未完成。
+    七份文件都一致时继续。有出入时，一次列明哪一端缺少哪些目录或文件，并按文件和条目说明内容的新增、删除和修改。询问用户是用 GitHub 版本更新本机、用本机版本更新 GitHub，还是暂不处理。收到明确授权后只同步指定文件，随后回读两端确认一致。
+
+    因访问失败无法核对时，列出未能核对的文件及原因，说明本轮核对未完成。
 
 ## 数据与表格
 
